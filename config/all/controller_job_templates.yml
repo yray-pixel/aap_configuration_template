@@ -69,4 +69,12 @@ controller_templates_all:
     credentials:
       - hub_token_user
       - vault
+controller_templates:
+  - name: nginx-test2-47d6e6_cache
+    organization: Default
+    project: nginx-test2-47d6e6
+    job_type: run
+    playbook: nginx-test2-47d6e6/ansible/run_cache.yml
+    inventory: ggg
+    prevent_instance_group_fallback: false
 ...
