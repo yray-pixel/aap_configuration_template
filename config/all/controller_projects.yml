@@ -22,5 +22,4 @@ controller_projects:
     scm_delete_on_update: true
     update_project: true
     wait: true
-    scm_credential: trues
 ...

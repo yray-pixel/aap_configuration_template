@@ -77,4 +77,12 @@ controller_templates:
     playbook: nginx-test2-47d6e6/ansible/run_cache.yml
     inventory: nginx-test2-47d6e6_inventory
     prevent_instance_group_fallback: false
+  - name: nginx-test2-47d6e6_nginx_multisite
+    organization: Default
+    project: nginx-test2-47d6e6
+    job_type: run
+    playbook: nginx-test2-47d6e6/ansible/run_nginx_multisite.yml
+    inventory: nginx-test2-47d6e6_inventory
+    prevent_instance_group_fallback: false
+    execution_environment: ddd
 ...
