@@ -1,3 +1,4 @@
 ---
-controller_inventories_dev: []
-...
+controller_inventories:
+  - name: nginx-test-131509_inventory
+    organization: Default

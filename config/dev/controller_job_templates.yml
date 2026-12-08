@@ -1,3 +1,8 @@
----
-controller_templates_dev: []
-...
+controller_templates_x2a_nginx_multisite:
+  - name: nginx-test-131509_nginx_multisite
+    organization: Default
+    project: nginx-test-131509
+    job_type: run
+    playbook: nginx-test-131509/ansible/run_nginx_multisite.yml
+    inventory: nginx-test-131509_inventory
+    prevent_instance_group_fallback: false
