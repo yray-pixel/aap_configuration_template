@@ -1,3 +1,6 @@
 ---
 controller_inventories_dev: []
+controller_inventories:
+  - name: nginx-test2-47d6e6_inventory
+    organization: Default
 ...
