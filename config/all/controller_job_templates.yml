@@ -69,4 +69,17 @@ controller_templates_all:
     credentials:
       - hub_token_user
       - vault
+controller_templates:
+  - name: nginx_multisite_nginx_multisite
+    organization: Default
+    project: nginx_multisite
+    job_type: run
+    playbook: f-4bf081/ansible/run_nginx_multisite.yml
+    inventory: nginx_multisite_inventory
+    prevent_instance_group_fallback: false
+    execution_environment: __X2A_REQUIRED_EXECUTION_ENVIRONMENT__
+    credentials:
+      - AWS S3 Credentials - nginx_multisite
+      - Nginx Site Token - nginx_multisite
+      - Nginx TLS Passphrase - nginx_multisite
 ...

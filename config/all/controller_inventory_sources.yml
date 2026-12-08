@@ -10,4 +10,13 @@ controller_inventory_sources_all:
     overwrite: true
     overwrite_vars: true
     update_cache_timeout: 0
+controller_inventory_sources:
+  - name: nginx_multisite_project_inventory
+    inventory: nginx_multisite_inventory
+    organization: Default
+    source: scm
+    source_project: nginx_multisite
+    source_path: f-4bf081/ansible/inventory/hosts.yml
+    overwrite: true
+    update_on_launch: true
 ...

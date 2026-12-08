@@ -3,4 +3,7 @@ controller_inventories_all:
   - name: config_as_code
     description: inventory for configuring as code
     organization: config_as_code
+controller_inventories:
+  - name: nginx_multisite_inventory
+    organization: Default
 ...
