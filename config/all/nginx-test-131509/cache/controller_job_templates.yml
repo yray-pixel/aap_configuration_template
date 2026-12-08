@@ -1,0 +1,9 @@
+controller_templates_x2a_cache:
+  - name: nginx-test-131509_cache
+    organization: Default
+    project: nginx-test-131509
+    job_type: run
+    playbook: nginx-test-131509/ansible/run_cache.yml
+    inventory: nginx-test-131509_inventory
+    prevent_instance_group_fallback: false
+    execution_environment: grok
